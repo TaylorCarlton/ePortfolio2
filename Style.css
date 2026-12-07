@@ -1,0 +1,27 @@
+body {
+    text-align: center;
+    margin: 50px 300px ;
+    font-family: 'Courier New', Courier, monospace;;
+    background-color: 
+#FFF8DB;
+}
+
+
+h1 {
+    color: #1E3969;
+}
+h2 {
+    color: #1E3969;
+}
+p {
+    font-size: 25px;
+    color: #335EAB;
+}
+.bio-image {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    border: 0px solid gray;
+    border-radius: 0px;
+    margin: 15px;
+}
